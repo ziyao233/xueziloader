@@ -8,9 +8,15 @@
 #ifndef _CSR_H_
 #define _CSR_H_
 
+#include <bitops.h>
+
 #define LOONGARCH_CSR_CRMD		0x0
 #define  CSR_CRMD_DA			(1 << 3)
 #define  CSR_CRMD_PG			(1 << 4)
+#define  CSR_CRMD_DATF_MASK		GENMASK(6, 5)
+#define  CSR_CRMD_DATF_SHIFT		5
+#define  CSR_CRMD_DATM_MASK		GENMASK(8, 7)
+#define  CSR_CRMD_DATM_SHIFT		7
 #define LOONGARCH_CSR_EENTRY		0xc
 #define LOONGARCH_CSR_IMPCTL1		0x80
 #define  CSR_AUTO_FLUSHSFB		(1 << 9)
