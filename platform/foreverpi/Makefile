@@ -7,3 +7,4 @@ BOARD_NAME = foreverpi
 include platform/ls2k0300/Makefile
 
 OBJS	+= platform/foreverpi/late.o
+MYCFLAGS += -Iinclude/platform-foreverpi

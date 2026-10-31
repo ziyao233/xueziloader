@@ -44,11 +44,10 @@ xuezi.elf: $(OBJS) $(EXTOBJS) xuezi.lds
 	$(LD) -o $@ $(MYLDFLAGS) $(OBJS) $(EXTOBJS) -Txuezi.lds
 
 %.o: %.c
-	$(CC) $(MYCFLAGS) -c $< -o $@ -Iinclude -Iinclude/platform-$(SOC)
+	$(CC) $(MYCFLAGS) -c $< -o $@ -Iinclude
 
 %.o: %.S
-	$(CCAS) $(MYCCASFLAGS) -c $< -o $@ \
-		-Iinclude -Iinclude/platform-$(SOC)
+	$(CCAS) $(MYCCASFLAGS) -c $< -o $@ -Iinclude
 
 clean:
 	-rm $(OBJS)
